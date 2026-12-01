@@ -35,18 +35,4 @@ Uma versão estilizada em **Java Swing** do clássico jogo Batalha Naval, com te
 
 ---
 
-## 🚀 Como Executar
-
-Certifique-se de ter o **Java JDK (8 ou superior)** instalado em sua máquina.
-
-1. Abra o terminal na pasta onde está o arquivo `tres.java`.
-2. Compile o código:
-   ```bash
-   javac tres.java
-   ```
-3. Execute o jogo:
-   ```bash
-   java tres
-   ```
-
 > **Nota:** O projeto não utiliza dependências externas nem salva arquivos em disco; o progresso dos Tokens Piratas é mantido enquanto a janela estiver aberta.
