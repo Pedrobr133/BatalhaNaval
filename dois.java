@@ -368,8 +368,10 @@ public class dois {
     }
 
     static void iniciarJogoComMeuCampo() {
-        configurarCampoBatalha(8, 8, 40, new int[]{1, 2, 2, 2, 6},1);
-        tiroM=40;
+        acertosM = 0;
+        acertou = false;
+        tiroM = 40;
+        configurarCampoBatalha(8, 8, 40, new int[]{1, 2, 2, 2, 6}, 1);
     }
 
     static void alternarCampo(boolean vezDoInimigo) {
