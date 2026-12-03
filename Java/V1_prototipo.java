@@ -2,7 +2,7 @@ import java.awt.*;
 import java.util.*;
 import javax.swing.*;
 
-public class BatalhaNavalMain {
+public class V1_prototipo {
     static int tiro;
     static int acertos = 0;
     static int totalPartes;

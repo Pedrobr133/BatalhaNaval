@@ -3,7 +3,7 @@ import java.nio.file.attribute.AclEntryType;
 import java.util.*;
 import javax.swing.*;
 
-public class dois {
+public class V2_IA {
     static int tiro;
     static int tiroM;
     static int acertos = 0;

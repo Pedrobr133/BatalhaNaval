@@ -4,7 +4,7 @@ import java.util.*;
 import javax.swing.*;
 import javax.swing.Timer;
 
-public class ProjetoFinal {
+public class V3_final {
 
     static int tiro;
     static int tiroM;
@@ -812,7 +812,7 @@ public class ProjetoFinal {
         }
     }
 
-    //  COMPONENTES VISUAIS SIMPLIFICADOS
+    //  COMPONENTES VISUAIS
     static class BotaoEstilo extends JButton {
         private boolean sobre = false;
         private final Color cor;
